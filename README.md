@@ -17,7 +17,7 @@
 
 ```bash
 cd ~/Library/Application\ Support/Sublime\ Text/Packages/
-git clone git@github.com:piece601/sublime-lsp-claude.git LSP-claude
+git clone git@github.com:piece601/sublime-claude.git sublime-claude
 ```
 
 ### 2. 設定 API Key

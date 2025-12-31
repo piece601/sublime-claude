@@ -1,0 +1,19 @@
+{
+  // Anthropic API Key
+  // Recommended: Use environment variable ANTHROPIC_API_KEY instead
+  // "api_key": "sk-ant-...",
+
+  // Claude model to use
+  "model": "claude-sonnet-4-5-20250929",
+
+  // Maximum tokens for responses
+  "max_tokens": 4096,
+
+  // Temperature (0.0 = deterministic, 1.0 = creative)
+  "temperature": 0.7,
+
+  // Available models (for reference):
+  // - claude-opus-4-5-20251101 (most capable, slowest)
+  // - claude-sonnet-4-5-20250929 (balanced, recommended)
+  // - claude-haiku-4-5-20250929 (fastest, most affordable)
+}

@@ -1,0 +1,75 @@
+[
+  {
+    "id": "preferences",
+    "children": [
+      {
+        "caption": "Package Settings",
+        "mnemonic": "P",
+        "id": "package-settings",
+        "children": [
+          {
+            "caption": "Claude",
+            "children": [
+              {
+                "caption": "Settings",
+                "command": "edit_settings",
+                "args": {
+                  "base_file": "${packages}/LSP-claude/Claude.sublime-settings",
+                  "default": "{\n\t$0\n}\n"
+                }
+              },
+              {
+                "caption": "-"
+              },
+              {
+                "caption": "Configure API Key",
+                "command": "claude_configure_api_key"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "edit",
+    "children": [
+      {
+        "id": "claude",
+        "caption": "Claude AI",
+        "children": [
+          {
+            "command": "claude_explain_code",
+            "caption": "Explain Code"
+          },
+          {
+            "command": "claude_refactor_code",
+            "caption": "Refactor Code"
+          },
+          {
+            "command": "claude_review_code",
+            "caption": "Review Code"
+          },
+          {
+            "caption": "-"
+          },
+          {
+            "command": "claude_generate_tests",
+            "caption": "Generate Tests"
+          },
+          {
+            "command": "claude_generate_docstring",
+            "caption": "Generate Docstring"
+          },
+          {
+            "caption": "-"
+          },
+          {
+            "command": "claude_ask",
+            "caption": "Ask Question..."
+          }
+        ]
+      }
+    ]
+  }
+]

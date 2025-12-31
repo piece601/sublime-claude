@@ -1,0 +1,30 @@
+[
+  {
+    "caption": "Claude: Explain Code",
+    "command": "claude_explain_code"
+  },
+  {
+    "caption": "Claude: Refactor Code",
+    "command": "claude_refactor_code"
+  },
+  {
+    "caption": "Claude: Review Code",
+    "command": "claude_review_code"
+  },
+  {
+    "caption": "Claude: Generate Tests",
+    "command": "claude_generate_tests"
+  },
+  {
+    "caption": "Claude: Generate Docstring",
+    "command": "claude_generate_docstring"
+  },
+  {
+    "caption": "Claude: Ask Question",
+    "command": "claude_ask"
+  },
+  {
+    "caption": "Claude: Configure API Key",
+    "command": "claude_configure_api_key"
+  }
+]
